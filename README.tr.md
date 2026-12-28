@@ -1,8 +1,8 @@
 # Anadolu Home — E-Ticaret Teslimat & Müşteri Elde Tutma Analizi
 
-**İş Analisti (Business Analyst) portfolyo vaka çalışması** · SQL · SQLite · Python · Süreç haritaları · BRD · User Story
+**İş Analisti (Business Analyst) portfolyo vaka çalışması** · SQL · SQLite · Süreç haritaları · BRD · User Story
 
-> **Not:** *Anadolu Home* **kurgusal** bir online ev eşyası perakendecisidir ve repodaki tüm veri **sentetik olarak üretilmiştir** (sabit seed, bkz. `scripts/generate_data.py`). Bu, gerçek bir şirket için yapılmış iş değil; bir problemi baştan sona nasıl ele aldığımı gösteren uygulama çalışmasıdır.
+> **Not:** *Anadolu Home* **kurgusal** bir online ev eşyası perakendecisidir ve repodaki tüm veri **sentetik olarak üretilmiştir** (üretim script'i bu repoda yer almıyor). Bu, gerçek bir şirket için yapılmış iş değil; bir problemi baştan sona nasıl ele aldığımı gösteren uygulama çalışmasıdır.
 
 ## Problem
 
@@ -23,9 +23,6 @@
 
 ## Çalıştırma
 
-```bash
-python scripts/generate_data.py
-python scripts/run_analysis.py
-```
+`data/anadolu_home.db` dosyasını bir SQLite programında (örneğin DB Browser for SQLite) açıp `sql/02_analysis.sql` içindeki sorguları çalıştırın.
 
 **Oğuzhan Kul** · Yönetim Bilişim Sistemleri · İzmir · [GitHub](https://github.com/Oguzhan-35)

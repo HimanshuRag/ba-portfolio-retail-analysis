@@ -1,10 +1,10 @@
 # Anadolu Home — E-Commerce Delivery & Retention Analysis
 
-**A Business Analyst portfolio case study** · SQL · SQLite · Python · BPMN-style process maps · BRD · User Stories
+**A Business Analyst portfolio case study** · SQL · SQLite · BPMN-style process maps · BRD · User Stories
 
 > 🇹🇷 Türkçe özet için: [README.tr.md](README.tr.md)
 
-> **Disclosure:** *Anadolu Home* is a **fictional** online home-goods retailer and all data in this repo is **synthetically generated** (fixed random seed, see `scripts/generate_data.py`). This is a practice case study, not work done for a real company. Its purpose is to show how I approach a business problem end-to-end: frame it, analyse it with data, and turn findings into requirements.
+> **Disclosure:** *Anadolu Home* is a **fictional** online home-goods retailer and all data in this repo is **synthetically generated** (by a script that is not part of this repo). This is a practice case study, not work done for a real company. Its purpose is to show how I approach a business problem end-to-end: frame it, analyse it with data, and turn findings into requirements.
 
 ---
 
@@ -31,25 +31,17 @@ docs/
   02-stakeholders-and-raci.md            Stakeholder map, interests, RACI
   03-process-as-is-to-be.md              AS-IS vs TO-BE order-to-delivery process (Mermaid diagrams)
   04-user-stories.md                     User stories with acceptance criteria (Given/When/Then)
-  05-analysis-results.md                 All SQL queries + results (auto-generated)
+  05-analysis-results.md                 All SQL queries + results
   06-recommendations-and-roadmap.md      Prioritised recommendations, KPI targets, impact estimate, risks
 sql/
   01_schema.sql                          Database schema
   02_analysis.sql                        8 KPI queries (CTEs, window-free joins, conditional aggregation)
-scripts/
-  generate_data.py                       Builds the synthetic SQLite DB + CSVs
-  run_analysis.py                        Runs the queries and writes docs/05-analysis-results.md
 data/                                    anadolu_home.db + CSV per table
 ```
 
 ## Reproduce it
 
-Requires only Python 3 (standard library — no packages).
-
-```bash
-python scripts/generate_data.py   # creates data/anadolu_home.db and CSVs
-python scripts/run_analysis.py    # regenerates docs/05-analysis-results.md
-```
+Open `data/anadolu_home.db` in any SQLite client (for example DB Browser for SQLite) and run the queries in `sql/02_analysis.sql`.
 
 ## Skills demonstrated
 

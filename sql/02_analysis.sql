@@ -1,5 +1,5 @@
 -- Anadolu Home - KPI analysis queries (SQLite).
--- Each block starts with "-- name: <id> | <title>" and is run by scripts/run_analysis.py.
+-- Each block starts with "-- name: <id> | <title>". Run against data/anadolu_home.db.
 
 -- name: q1_monthly_kpis | Q1. Monthly revenue, orders and average order value (AOV)
 WITH order_value AS (
