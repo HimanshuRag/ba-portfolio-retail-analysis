@@ -20,7 +20,7 @@ Anadolu Home sells furniture, kitchenware, textiles, decor and lighting online a
 | 2 | The damage has a **threshold**: 1–2 days late barely moves ratings (4.07 vs 4.09), but 3+ days late drops it to **2.71** and 44.6% give 1–2 stars. | Q3 |
 | 3 | Delays are **geographic**: Van, Diyarbakır, Trabzon have 83–95% late deliveries; Istanbul averages well under one day late. | Q6 |
 | 4 | **Furniture** has the highest return rate (13.9%) *and* the lowest margin (37.5%) — it is the least profitable category once returns are counted. | Q5 |
-| 5 | **Black Friday discounts cannibalised revenue**: orders +19% vs Oct, but AOV fell from ₺2,663 to ₺2,053 and net revenue fell ~15%. | Q1 |
+| 5 | **Black Friday discounts cannibalised revenue**: orders +19% vs Oct, but AOV fell from ₺2,599 to ₺1,934 and net revenue fell ~15%. | Q1 |
 | 6 | **Acquisition channel is not the lever** — repeat rate is ~25–28% in every channel. Spend on retention/logistics, not on channel mix. | Q7 |
 
 ## What's in this repo

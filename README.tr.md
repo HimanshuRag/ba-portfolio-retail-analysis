@@ -14,7 +14,7 @@
 2. **Eşik etkisi var:** 1–2 gün gecikme puanı neredeyse etkilemiyor (4,07 vs 4,09); 3+ gün gecikmede puan 2,71'e düşüyor.
 3. **Gecikme coğrafi:** Van, Diyarbakır, Trabzon'da teslimatların %83–95'i geç.
 4. **Mobilya** hem en yüksek iade oranına (%13,9) hem en düşük marja (%37,5) sahip.
-5. **Black Friday indirimi geliri eritti:** Sipariş +%19, ama sepet ortalaması ₺2.663 → ₺2.053.
+5. **Black Friday indirimi geliri eritti:** Sipariş +%19, ama sepet ortalaması ₺2.599 → ₺1.934.
 6. **Kanal seçimi kaldıraç değil:** Tüm kanallarda tekrar alım oranı ~%25–28.
 
 ## İçerik

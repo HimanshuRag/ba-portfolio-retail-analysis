@@ -11,7 +11,7 @@ WITH order_value AS (
 SELECT substr(order_date, 1, 7)                         AS month,
        COUNT(*)                                         AS orders,
        ROUND(SUM(CASE WHEN status = 'delivered' THEN value END)) AS net_revenue_try,
-       ROUND(AVG(value))                                AS aov_try
+       ROUND(AVG(CASE WHEN status = 'delivered' THEN value END)) AS aov_try
 FROM order_value
 GROUP BY 1 ORDER BY 1;
 

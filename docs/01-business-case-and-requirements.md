@@ -12,7 +12,7 @@ Growth is being bought, not retained. Management sees (a) a low repeat-purchase 
 | O1 | Increase repeat-purchase rate | 27% of customers | 35% |
 | O2 | Reduce share of orders delivered 3+ days late | see Q3/Q6 | halve it, starting with the 6 worst cities |
 | O3 | Reduce furniture return rate | 13.9% | ≤ 9% |
-| O4 | Protect margin on promotions | Nov AOV ₺2,053 (−23% vs Oct) | Promo AOV ≥ ₺2,500 |
+| O4 | Protect margin on promotions | Nov AOV ₺1,934 (−26% vs Oct) | Promo AOV ≥ ₺2,500 |
 | O5 | Reduce checkout abandonment | 57.4% | ≤ 50% |
 
 ## 4. Scope
